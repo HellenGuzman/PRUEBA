@@ -1,0 +1,108 @@
+body{
+    margin: 0;
+    background-color: rgb(207, 147, 247);
+    font-family: Verdana, 'open sans', Times;
+}
+
+/* ENCABEZADO */
+.dg_celeste{
+    background-color: rgb(116, 184, 248);
+    text-align: center;
+    padding: 20px;
+    margin: 20px auto;
+    width: 90%;
+    border-radius: 10px;
+}
+
+
+/* CONTENEDOR GENERAL */
+.contenedor {
+    width: 90%;
+    margin: auto;
+}
+
+/* ===== MENU HORIZONTAL ===== */
+.menu-toggle {
+    font-size: 28px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 15px;
+
+}
+
+.menu {
+    position: fixed;
+    top: 0;
+    left: -260px; /* oculto */
+    width: 250px;
+    height: 100%;
+    background: white;
+    padding-top: 60px;
+    transition: left 0.3s ease;
+    border-radius: 0 12px 12px 0;
+}
+
+.menu.show {
+    left: 0;
+}
+
+.menu ol {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 20px;
+}
+
+.menu li {
+    position: right;
+}
+
+.menu a, .dropbtn {
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.menu a:hover, .dropbtn:hover {
+    color: #f0ad4e;
+}
+
+/* DROPDOWN */
+.dropdown-content {
+    display: none;
+    position: relative;
+    top: 35px;
+    background: white;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.show {
+    display: block;
+}
+
+/* CONTENIDO */
+.contenido {
+    text-align: center;
+    padding: 20px;
+}
+
+/* IMAGEN RESPONSIVE */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.menu-toggle {
+    font-size: 30px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 15px;
+}

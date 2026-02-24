@@ -1,0 +1,102 @@
+/* Reset general */
+/* Reset básico */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(236, 195, 161);
+    font-family: Verdana, sans-serif;
+}
+
+/* Contenedor principal unificado */
+.header-unificado {
+    width: 95%;
+    max-width: 1000px;
+    margin: 20px auto;
+    background-color: white;
+    border-radius: 20px; /* Bordes redondeados como en tu foto */
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Franja Celeste */
+.dg_celeste {
+    background-color: rgb(116, 184, 248);
+    text-align: center;
+    padding: 25px 15px;
+}
+
+.dg_celeste h1 { 
+    margin: 0; 
+    font-size: 1.4rem; 
+    text-transform: uppercase;
+}
+
+.dg_celeste p { 
+    margin: 8px 0 0; 
+    font-size: 1rem; 
+}
+
+/* Área del Menú Blanco */
+.menu {
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.nav-list {
+    display: flex;
+    flex-wrap: wrap; /* CLAVE: permite que los items bajen en celulares */
+    justify-content: center;
+    gap: 15px; /* Espacio entre los enlaces */
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Estilo de los enlaces (como en tu segunda imagen) */
+.nav-list li a {
+    text-decoration: none;
+    color: #1c1c1c;
+    font-weight: bold;
+    font-size: 1.1rem;
+    padding: 5px 10px;
+    border-bottom: 4px solid transparent; /* El borde de color abajo */
+    transition: all 0.2s ease;
+}
+
+/* Colores de los bordes inferiores */
+
+
+/* Efecto al pasar el mouse */
+.nav-list li a:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+    border-radius: 5px;
+}
+
+.menu a:hover {
+    color: #f0ad4e;
+}
+
+/* CONTENIDO */
+.contenido {
+    text-align: center;
+    padding: 20px;
+}
+
+/* IMAGEN RESPONSIVE */
+img {
+    max-width: 100%;
+    height: auto;
+    align-self: center;
+    border-radius: 12px;
+}
+/* --- Ajuste específico para pantallas muy pequeñas --- */
+@media (max-width: 480px) {
+    .nav-list {
+        gap: 10px;
+    }
+    .nav-list li a {
+        font-size: 0.9rem; /* Un poco más pequeño para que quepa mejor */
+        padding: 8px;
+    }
+}

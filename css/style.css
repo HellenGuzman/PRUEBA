@@ -1,0 +1,161 @@
+
+#body{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+body{
+    margin: 0;
+    background-color: rgb(236, 195, 161);
+    font-family: Verdana, 'open sans', Times;
+    min-height: 100vh;
+    
+}
+
+/* ENCABEZADO */
+.dg_celeste{
+    background-color: rgb(116, 184, 248);
+    text-align: center;
+    padding: 20px;
+    margin: 20px auto;
+    width: 90%;
+    border-radius: 10px;
+}
+
+/* CONTENEDOR GENERAL */
+.contenedor {
+    width: 90%;
+    margin: auto;
+}
+
+.menu{
+    background: white;
+    padding: 10px;
+    margin: 5px auto;
+    margin-left: 5px auto;
+    width: 90%;
+    border-radius: 10px;
+}
+.nav-list ul {
+    text-align: center;
+    list-style: none;
+    justify-content: space-around;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    font-weight: bold;
+
+}
+.nav-list {
+    display: flex;
+    gap: 1rem;
+    list-style-type: none;
+
+}
+.nav-list li {
+       display: inline-block;
+}
+
+
+.nav-list li a {
+ text-decoration: none;
+    color: #1c1c1c;
+    font-weight: bold;
+    white-space: nowrap; /* evita que bajen */
+}
+
+.menu a:hover {
+    color: #f0ad4e;
+}
+
+  #cerrar, #abrir {
+        opacity: 0;
+        visibility: hidden;
+    }
+
+@media screen and (max-width: 768px) {
+     #cerrar, #abrir {
+        opacity: 1;
+        visibility: visible;
+    }
+.Abrir-menu, #cerrar {
+    display: block;
+
+}
+
+.menu{
+   opacity: 0;
+   visibility: hidden;
+}
+
+.menu {
+    opacity: 0;
+    visibility: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background: white;
+    padding: 5px 0;
+    width: auto;
+    margin: 10px auto;
+     margin-left: auto;
+    border-radius: 10px;
+}
+.menu.visible{
+ opacity: 1;
+   visibility: visible;
+}
+}
+#abrir {
+    position: flex;
+    top: 120px;
+    left: 10px;
+    z-index: 1000;
+}
+#cerrar {
+    position: flex;
+    top: 120px;
+    left: 10px;
+}
+
+.menu a:hover {
+    color: #f0ad4e;
+}
+
+/* CONTENIDO */
+.contenido {
+    text-align: center;
+    padding: 20px;
+}
+
+.ul{
+    margin-top: none;
+    margin-bottom: none;
+}
+
+
+.card{
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0,.5);
+    padding: 30px;
+    margin-bottom: 2rem;
+    max-width: 900px
+ 
+}
+
+/* IMAGEN RESPONSIVE */
+img {
+    max-width: 100%;
+    height: auto;
+    align-self: center;
+    border-radius: 12px;
+}
+
+@media (max-width: 768px) 
+{ .menu ul { flex-direction: column; gap: 10px; }}
